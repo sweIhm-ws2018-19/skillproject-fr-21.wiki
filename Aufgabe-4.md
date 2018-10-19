@@ -1,3 +1,4 @@
+```java
 /* @author Alexander Schreiner (schrein2@hm.edu)
 * Software Engineering Übungsblatt: UML Klassen- und Objektdiagramme
 * Aufgabe 4
@@ -34,3 +35,4 @@ class geldBetrag{
 	private int value;
 	private String currency;
 }
+```
