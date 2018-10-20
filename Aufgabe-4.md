@@ -5,7 +5,7 @@
 */
 
 abstract class Kunde {
-	
+	private list<konto> konto;  // Ein Kunde braucht mindestens ein oder mehrere Konten.
 	
 }
 
@@ -26,9 +26,8 @@ class Adresse {
 }
 class Konto{
 	private String bezeichnung;
-	public geldBetrag saldo(){
-		
-	}
+        private list<kunde> kunde;  // ein Konto hat mindestens einen Kunden oder mehrere.  
+	public geldBetrag saldo(){}
 	public void einzahlen(geldBetrag eingBetrag){}
 }
 class geldBetrag{
