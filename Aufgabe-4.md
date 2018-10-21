@@ -1,3 +1,5 @@
+[aufgabe4.png](https://postimg.cc/MXQJrY63)
+
 ```java
 /* @author Alexander Schreiner (schrein2@hm.edu)
 * Software Engineering Übungsblatt: UML Klassen- und Objektdiagramme
