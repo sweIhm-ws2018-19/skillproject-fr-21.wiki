@@ -1,4 +1,4 @@
-[aufgabe4.png](https://postimg.cc/MXQJrY63)
+![Klassendiagramm zu Aufgabe 4](https://i.postimg.cc/66H6qHDK/aufgabe4.png)
 
 ```java
 /* @author Alexander Schreiner (schrein2@hm.edu)
