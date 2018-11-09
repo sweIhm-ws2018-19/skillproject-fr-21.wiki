@@ -5,7 +5,7 @@
 * Aleksandar Ivanov
 * Alexander Schreiner
 
-## Alexa Skill zur ÖPNV "GuideLines"
+## Alexa Skill zur ÖPNV "GuideLines" - Systemidee
 Unser großes Projekt zur Vorlesung dieses Semester ist gemeinsam mit Tourismusmanagment-Studenten der FK14
 einen Alexa Skill zu entwickeln. Gemeinsam mit Timo Bunghardt und Sina Lorenz entwickeln wir einen Alexa-Skill, der dem Benutzer hilft Bahn- und Busverbindungen intuitiv zu erfragen.
 Durch die anfängliche Erstellung eines Nutzerprofils werden personalisierte Ziele festgelegt.
