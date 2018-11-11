@@ -12,3 +12,6 @@ Durch die anfängliche Erstellung eines Nutzerprofils werden personalisierte Zie
 Diese und die Berücksichtigung der aktuellen Verkehrslage helfen dabei, eine verlässliche und schnelle Auskunft über die Abfahrtszeit bereitzustellen.
 Die Storyline als grobes "Gerüst" dieser Anwendung ist [hier](https://getstoryline.com/shared/projects/bf4d507c3a4a7754d54daa1de084d6f40d21c23f)
 zu finden.
+
+## Anwendungsfalldiagramm
+![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/GuideLines/anwendungsfalldiagramm.png)
