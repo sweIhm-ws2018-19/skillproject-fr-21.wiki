@@ -15,3 +15,7 @@ zu finden.
 
 ## Anwendungsfalldiagramm
 ![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/GuideLines/anwendungsfalldiagramm.png)
+
+
+## Fachklassenmodell (Analyseklassenmodell)
+![FachklassenmodellV3](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/GuideLines/FachklassenV3.png)
