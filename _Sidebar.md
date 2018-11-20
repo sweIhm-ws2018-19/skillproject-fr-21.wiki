@@ -4,3 +4,4 @@
 * [Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki#anwendungsfalldiagramm)<br>
 * [Product Backlog](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/projects/1#column-3746376)<br>
 * [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki#fachklassenmodell-analyseklassenmodell) <br>
+### 1. Sprint - Prototyp <br>
