@@ -6,3 +6,4 @@
 * [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki#fachklassenmodell-analyseklassenmodell) <br>
 ### 1. Sprint - Prototyp <br>
 * [Sprint-Ziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/Sprint-1#sprint-ziel)
+* [Aufgabenverteilung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/Sprint-1#aufgabenverteilung)
