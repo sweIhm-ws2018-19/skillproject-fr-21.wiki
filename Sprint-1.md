@@ -1,3 +1,3 @@
 # Sprint-Ziel
 
-Unser Ziel für den ersten Sprint ist es, herauszufinden, wie man mittels DysnamoDB Werte in dem Alexa Skill speichern kann, sodass diese bei späterer Verwendung verwendet werden können. Später sollen so die Profile mit Startadresse und Zieladressen gespeichert werden. Außerdem wollen wir das grobe Gerüst für die Einrichtung implementieren. Also alle IntentHandler die dafür notwendig sind.
+Unser Ziel für den ersten Sprint ist es, herauszufinden, wie man mittels DynamoDB Werte in dem Alexa Skill speichern kann, sodass diese bei späterer Verwendung verwendet werden können. Später sollen so die Profile mit Startadresse und Zieladressen gespeichert werden. Außerdem wollen wir das grobe Gerüst für die Einrichtung implementieren. Also alle IntentHandler die dafür notwendig sind.
