@@ -19,3 +19,7 @@ zu finden.
 
 ## Fachklassenmodell (Analyseklassenmodell)
 ![FachklassenmodellV3](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/GuideLines/FachklassenV3.png)
+
+## Sprint 1 - Prototyp
+
+Unser Ziel für den ersten Sprint ist es, herauszufinden, wie man mittels DysnamoDB Werte in dem Alexa Skill speichern kann, sodass diese bei späterer Verwendung verwendet werden können. Später sollen so die Profile mit Startadresse und Zieladressen gespeichert werden. Außerdem wollen wir das grobe Gerüst für die Einrichtung implementieren. Also alle IntentHandler die dafür notwendig sind.
