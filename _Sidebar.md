@@ -14,3 +14,4 @@
 * [Bearbeitung der Ziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/2.Sprint#Bearbeitung-der-Ziele) <br>
 * [Heimatadressen Erstellung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/Diagramms/sequenzdiagramm_einrichtung.png#Sequenzdiagramm-für-die-Heimatadressen-Einrichtung) <br>
 ### 3. Sprint
+* [Sprint-Ziele](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/3.Sprint) <br>
