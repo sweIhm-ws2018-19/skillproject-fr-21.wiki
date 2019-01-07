@@ -10,5 +10,6 @@
 * [Aufgabenverteilung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/1.-Sprint#aufgabenverteilung)
 * [Sequenzdiagramm EInrichtung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/1.-Sprint#sequenzdiagramm-zur-einrichtung)
 ### 2. Sprint
+* [Sprint-Ziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/2.Sprint#sprint-ziel)
 
 ### 3. Sprint
