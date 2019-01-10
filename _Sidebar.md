@@ -8,11 +8,11 @@
 ### 1. Sprint - Prototyp <br>
 * [Sprint-Ziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/1.-Sprint#sprint-ziel) <br>
 * [Aufgabenverteilung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/1.-Sprint#aufgabenverteilung) <br>
-* [Sequenzdiagramm EInrichtung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/1.-Sprint#sequenzdiagramm-zur-einrichtung) <br>
+* [Sequenzdiagramm Einrichtung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/1.-Sprint#sequenzdiagramm-zur-einrichtung) <br>
 ### 2. Sprint
 * [Sprint-Ziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/2.Sprint#sprint-ziel) <br>
 * [Bearbeitung der Ziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/2.Sprint#Bearbeitung-der-Ziele) <br>
-* [Heimatadressen Erstellung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/Diagramms/sequenzdiagramm_einrichtung.png#Sequenzdiagramm-für-die-Heimatadressen-Einrichtung) <br>
+* [Heimatadressen Erstellung Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/Diagramms/sequenzdiagramm_einrichtung.png#Sequenzdiagramm-für-die-Heimatadressen-Einrichtung) <br>
 ### 3. Sprint
 * [Sprint-Ziele](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/3.Sprint) <br>
 * [Aktivitätsdiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/Diagramms/Akrivit%C3%A4tsdiagramm.png) <br>
