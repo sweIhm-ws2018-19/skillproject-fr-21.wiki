@@ -15,3 +15,5 @@
 * [Heimatadressen Erstellung](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/Diagramms/sequenzdiagramm_einrichtung.png#Sequenzdiagramm-für-die-Heimatadressen-Einrichtung) <br>
 ### 3. Sprint
 * [Sprint-Ziele](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/wiki/3.Sprint) <br>
+* [Aktivitätsdiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/Diagramms/Akrivit%C3%A4tsdiagramm.png) <br>
+* [Klassendiagram](https://github.com/sweIhm-ws2018-19/skillproject-fr-21/blob/master/Diagramms/Bildschirmfoto%202019-01-10%20um%2017.01.51.png) <br>
